@@ -1,0 +1,8 @@
+{
+  "name": "أرقامي - استقبال رسائل التفعيل مجاناً",
+  "description": "موقع مجاني لاستقبال رسائل التفعيل (OTP) وأرقام افتراضية لجميع الدول العربية والأجنبية لتفعيل مواقع التواصل الاجتماعي بواجهة متجاوبة للهاتف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
